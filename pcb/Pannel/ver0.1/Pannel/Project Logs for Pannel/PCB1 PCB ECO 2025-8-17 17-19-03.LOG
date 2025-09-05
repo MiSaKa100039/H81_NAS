@@ -1,0 +1,61 @@
+Added Component: Designator=J10(XT30-M)
+Add Pin To Net: Unknown Pin: Pin U6-1
+Add Pin To Net: Unknown Pin: Pin U6-2
+Add Pin To Net: Unknown Pin: Pin U6-3
+Add Pin To Net: Unknown Pin: Pin U6-4
+Add Pin To Net: Unknown Pin: Pin U6-5
+Add Pin To Net: Unknown Pin: Pin U6-6
+Add Pin To Net: Unknown Pin: Pin U6-7
+Add Pin To Net: Unknown Pin: Pin U6-8
+Add Pin To Net: Unknown Pin: Pin U7-78
+Add Pin To Net: Unknown Pin: Pin U7-79
+Add Pin To Net: Unknown Pin: Pin U7-80
+Add Pin To Net: Unknown Pin: Pin U7-81
+Add Pin To Net: Unknown Pin: Pin U7-82
+Add Pin To Net: Unknown Pin: Pin U7-83
+Add Pin To Net: Unknown Pin: Pin U7-84
+Add Pin To Net: Unknown Pin: Pin U7-85
+Add Pin To Net: Unknown Pin: Pin U7-86
+Add Pin To Net: Unknown Pin: Pin U7-87
+Add Pin To Net: Unknown Pin: Pin U7-88
+Add Pin To Net: Unknown Pin: Pin U7-89
+Add Pin To Net: Unknown Pin: Pin Y1-1
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Pin To Net: Unknown Pin: Pin Y1-3
+Add Pin To Net: Unknown Pin: Pin Y1-4
+Add Differential Pair: Number of nets in differential pair cap_TX5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKN is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKP is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP5 is 1 instead of 2
+Added Member To Class: ClassName=Connector Member=Component J10 XT30
+Add Class Member: Failed to add class member : Component U6 P25D40H
+Add Class Member: Failed to add class member : Component Y1 25Mhz

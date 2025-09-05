@@ -1,0 +1,39 @@
+Removed Pin From Net: NetName=cap_TX1_N Pin=C11-1
+Removed Pin From Net: NetName=cap_RX1_P Pin=C84-1
+Removed Pin From Net: NetName=cap_TX1_N Pin=J6-S3
+Removed Pin From Net: NetName=cap_RX1_P Pin=J6-S6
+Removed Member From Class: ClassName=SATA Member=GND
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
+Added Pin To Net: NetName=cap_RX5_P Pin=C84-1
+Added Pin To Net: NetName=cap_RX5_P Pin=J6-S6
+Added Net: Name=cap_RX5_P
+Added Pin To Net: NetName=cap_TX5_N Pin=C11-1
+Added Pin To Net: NetName=cap_TX5_N Pin=J6-S3
+Added Net: Name=cap_TX5_N
+Added Differential Pair: Name=cap_RX5
+Added Differential Pair: Name=cap_TX5
+Add Differential Pair: Number of nets in differential pair SRX0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STX3 is 1 instead of 2
+Added Member To Class: ClassName=SATA Member=Wire cap_RX1_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX1_P
+Added Member To Class: ClassName=SATA Member=Wire cap_RX2_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX2_P
+Added Member To Class: ClassName=SATA Member=Wire cap_RX3_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX3_P
+Added Member To Class: ClassName=SATA Member=Wire cap_RX4_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX4_P
+Added Member To Class: ClassName=SATA Member=Wire cap_RX5_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX5_P
+Added Member To Class: ClassName=SATA Member=Wire cap_RX6_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX6_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX2_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX2_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX3_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX3_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX4_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX4_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX5_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX5_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX6_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX6_P

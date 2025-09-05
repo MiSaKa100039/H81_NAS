@@ -1,0 +1,14 @@
+Removed Member From Class: ClassName=Connector Member=TP1
+Removed Member From Class: ClassName=Connector Member=TP2
+Added Component: Designator=JP5(焊盘 5x3)
+Add component (AddParameter): Name = "BOM名称"; Value = "2P接插件"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=JP6(焊盘 5x3)
+Add component (AddParameter): Name = "BOM名称"; Value = "2P接插件"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=JP5-1
+Added Pin To Net: NetName=VCC12V Pin=JP6-1
+Added Member To Class: ClassName=Connector Member=Component JP5 HDR-1X2
+Added Member To Class: ClassName=Connector Member=Component JP6 HDR-1X2

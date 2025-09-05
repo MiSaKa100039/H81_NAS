@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=STX1_P Pin=C1-2
+Removed Pin From Net: NetName=STX2_P Pin=C2-2
+Removed Pin From Net: NetName=STX3_P Pin=C3-2
+Removed Pin From Net: NetName=STX2_N Pin=C5-2
+Removed Pin From Net: NetName=STX3_N Pin=C6-2
+Removed Pin From Net: NetName=STX4_P Pin=C7-2
+Removed Pin From Net: NetName=STX5_P Pin=C8-2
+Removed Pin From Net: NetName=STX4_N Pin=C10-2
+Removed Pin From Net: NetName=STX5_N Pin=C11-2
+Removed Pin From Net: NetName=SRX1_N Pin=C74-2
+Removed Pin From Net: NetName=SRX2_N Pin=C75-2
+Removed Pin From Net: NetName=SRX3_N Pin=C76-2
+Removed Pin From Net: NetName=SRX1_P Pin=C77-2
+Removed Pin From Net: NetName=SRX2_P Pin=C78-2
+Removed Pin From Net: NetName=SRX3_P Pin=C79-2
+Removed Pin From Net: NetName=SRX4_N Pin=C80-2
+Removed Pin From Net: NetName=SRX5_N Pin=C81-2
+Removed Pin From Net: NetName=SRX4_P Pin=C83-2
+Removed Pin From Net: NetName=SRX5_P Pin=C84-2
+Added Pin To Net: NetName=STX0_P Pin=C1-2
+Added Pin To Net: NetName=STX1_P Pin=C2-2
+Added Pin To Net: NetName=STX2_P Pin=C3-2
+Added Pin To Net: NetName=STX1_N Pin=C5-2
+Added Pin To Net: NetName=STX2_N Pin=C6-2
+Added Pin To Net: NetName=STX3_P Pin=C7-2
+Added Pin To Net: NetName=STX4_P Pin=C8-2
+Added Pin To Net: NetName=STX5_P Pin=C9-2
+Added Pin To Net: NetName=STX3_N Pin=C10-2
+Added Pin To Net: NetName=STX4_N Pin=C11-2
+Added Pin To Net: NetName=STX5_N Pin=C12-2
+Added Pin To Net: NetName=SRX0_N Pin=C74-2
+Added Pin To Net: NetName=SRX1_N Pin=C75-2
+Added Pin To Net: NetName=SRX2_N Pin=C76-2
+Added Pin To Net: NetName=SRX0_P Pin=C77-2
+Added Pin To Net: NetName=SRX1_P Pin=C78-2
+Added Pin To Net: NetName=SRX2_P Pin=C79-2
+Added Pin To Net: NetName=SRX3_N Pin=C80-2
+Added Pin To Net: NetName=SRX4_N Pin=C81-2
+Added Pin To Net: NetName=SRX5_N Pin=C82-2
+Added Pin To Net: NetName=SRX3_P Pin=C83-2
+Added Pin To Net: NetName=SRX4_P Pin=C84-2
+Added Pin To Net: NetName=SRX5_P Pin=C85-2
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
+Change Net Name : Old Net Name=cap_RX1_N New Net Name=cap_RX0_N
+Change Net Name : Old Net Name=cap_RX1_P New Net Name=cap_RX0_P
+Change Net Name : Old Net Name=cap_RX2_N New Net Name=cap_RX1_N
+Change Net Name : Old Net Name=cap_RX2_P New Net Name=cap_RX1_P
+Change Net Name : Old Net Name=cap_RX3_N New Net Name=cap_RX2_N
+Change Net Name : Old Net Name=cap_RX3_P New Net Name=cap_RX2_P
+Change Net Name : Old Net Name=cap_RX4_N New Net Name=cap_RX3_N
+Change Net Name : Old Net Name=cap_RX4_P New Net Name=cap_RX3_P
+Change Net Name : Old Net Name=cap_RX5_N New Net Name=cap_RX4_N
+Change Net Name : Old Net Name=cap_RX5_P New Net Name=cap_RX4_P
+Change Net Name : Old Net Name=cap_RX6_N New Net Name=cap_RX5_N
+Change Net Name : Old Net Name=cap_RX6_P New Net Name=cap_RX5_P
+Change Net Name : Old Net Name=cap_TX1_N New Net Name=cap_TX0_N
+Change Net Name : Old Net Name=cap_TX1_P New Net Name=cap_TX0_P
+Change Net Name : Old Net Name=cap_TX2_N New Net Name=cap_TX1_N
+Change Net Name : Old Net Name=cap_TX2_P New Net Name=cap_TX1_P
+Change Net Name : Old Net Name=cap_TX3_N New Net Name=cap_TX2_N
+Change Net Name : Old Net Name=cap_TX3_P New Net Name=cap_TX2_P
+Change Net Name : Old Net Name=cap_TX4_N New Net Name=cap_TX3_N
+Change Net Name : Old Net Name=cap_TX4_P New Net Name=cap_TX3_P
+Change Net Name : Old Net Name=cap_TX5_N New Net Name=cap_TX4_N
+Change Net Name : Old Net Name=cap_TX5_P New Net Name=cap_TX4_P
+Change Net Name : Old Net Name=cap_TX6_N New Net Name=cap_TX5_N
+Change Net Name : Old Net Name=cap_TX6_P New Net Name=cap_TX5_P
+Added Differential Pair: Name=cap_RX0
+Added Differential Pair: Name=cap_TX0

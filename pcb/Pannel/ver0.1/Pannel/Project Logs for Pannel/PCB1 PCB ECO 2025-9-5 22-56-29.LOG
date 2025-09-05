@@ -1,0 +1,55 @@
+Added Component: Designator=J9(TypeC 24p Ö±Á¢)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1054500101/Molex/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Molex"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1054500101"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1054500101/Molex/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J9-A1
+Added Pin To Net: NetName=GND Pin=J9-A12
+Added Pin To Net: NetName=GND Pin=J9-B1
+Added Pin To Net: NetName=GND Pin=J9-B12
+Added Pin To Net: NetName=GND Pin=J9-SH1
+Added Pin To Net: NetName=GND Pin=J9-SH2
+Added Pin To Net: NetName=GND Pin=J9-SH3
+Added Pin To Net: NetName=GND Pin=J9-SH4
+Add Pin To Net: Unknown Pin: Pin JP1-1
+Add Pin To Net: Unknown Pin: Pin JP2-1
+Added Pin To Net: NetName=IN_CC1 Pin=J9-A5
+Added Net: Name=IN_CC1
+Added Pin To Net: NetName=IN_CC2 Pin=J9-B5
+Added Net: Name=IN_CC2
+Added Pin To Net: NetName=IN_SSRX1_N Pin=J9-B11
+Added Net: Name=IN_SSRX1_N
+Added Pin To Net: NetName=IN_SSRX1_P Pin=J9-B10
+Added Net: Name=IN_SSRX1_P
+Added Pin To Net: NetName=IN_SSRX2_N Pin=J9-A10
+Added Net: Name=IN_SSRX2_N
+Added Pin To Net: NetName=IN_SSRX2_P Pin=J9-A11
+Added Net: Name=IN_SSRX2_P
+Added Pin To Net: NetName=IN_SSTX1_N Pin=J9-A3
+Added Net: Name=IN_SSTX1_N
+Added Pin To Net: NetName=IN_SSTX1_P Pin=J9-A2
+Added Net: Name=IN_SSTX1_P
+Added Pin To Net: NetName=IN_SSTX2_N Pin=J9-B2
+Added Net: Name=IN_SSTX2_N
+Added Pin To Net: NetName=IN_SSTX2_P Pin=J9-B3
+Added Net: Name=IN_SSTX2_P
+Added Pin To Net: NetName=USBD_N Pin=J9-A7
+Added Pin To Net: NetName=USBD_N Pin=J9-B7
+Added Net: Name=USBD_N
+Added Pin To Net: NetName=USBD_P Pin=J9-A6
+Added Pin To Net: NetName=USBD_P Pin=J9-B6
+Added Net: Name=USBD_P
+Added Pin To Net: NetName=VBUS Pin=J9-A4
+Added Pin To Net: NetName=VBUS Pin=J9-A9
+Added Pin To Net: NetName=VBUS Pin=J9-B4
+Added Pin To Net: NetName=VBUS Pin=J9-B9
+Added Net: Name=VBUS
+Added Differential Pair: Name=IN_SSRX1
+Added Differential Pair: Name=IN_SSRX2
+Added Differential Pair: Name=IN_SSTX1
+Added Differential Pair: Name=IN_SSTX2
+Added Differential Pair: Name=USBD
+Added Member To Class: ClassName=Connector Member=Component J9 Typec 24p
+Added Member To Class: ClassName=Pwr Member=Component U2 TPS54335A-QFN

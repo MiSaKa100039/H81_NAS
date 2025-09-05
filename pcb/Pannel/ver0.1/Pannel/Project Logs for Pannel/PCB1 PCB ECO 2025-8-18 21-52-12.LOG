@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=SRX3_P Pin=U7-5
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
+Added Pin To Net: NetName=STX3_P Pin=U7-5
+Added Differential Pair: Name=STX3
+Added Member To Class: ClassName=SATA Member=Wire STX3_P

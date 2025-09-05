@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=STX1_N Pin=C4-2
+Removed Member From Class: ClassName=SATA Member=cap_RX0_N
+Removed Member From Class: ClassName=SATA Member=cap_RX0_P
+Removed Member From Class: ClassName=SATA Member=cap_TX0_N
+Removed Member From Class: ClassName=SATA Member=cap_TX0_P
+Added Pin To Net: NetName=STX0_N Pin=C4-2
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
+Added Differential Pair: Name=cap_RX5
+Added Differential Pair: Name=cap_TX5
+Added Member To Class: ClassName=SATA Member=Wire cap_RX2_P
+Added Member To Class: ClassName=SATA Member=Wire cap_RX3_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX4_N
+Added Member To Class: ClassName=SATA Member=Wire cap_RX4_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX1_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX2_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX3_N
+Added Member To Class: ClassName=SATA Member=Wire cap_TX3_P
+Added Member To Class: ClassName=SATA Member=Wire cap_TX5_P

@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=PECLK_P Pin=J8-P2
+Removed Pin From Net: NetName=PECLK_N Pin=J8-P3
+Removed Pin From Net: NetName=CLKREQN Pin=J8-P5
+Removed Pin From Net: NetName=PERSTN Pin=J8-P6
+Added Pin To Net: NetName=PERSTN Pin=J8-P2
+Added Pin To Net: NetName=PECLK_P Pin=J8-P5
+Added Pin To Net: NetName=PECLK_N Pin=J8-P6
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4

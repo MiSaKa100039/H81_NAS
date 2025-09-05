@@ -1,0 +1,149 @@
+Added Component: Designator=J1(SATA 15P ÌùÆ¬)
+Add Component: Footprint Not Found MOLEX_1054500101
+Added Component: Designator=J3(SATA 15P ÌùÆ¬)
+Added Component: Designator=J4(SATA 15P ÌùÆ¬)
+Added Component: Designator=J5(SATA 15P ÌùÆ¬)
+Added Component: Designator=J6(SATA 15P ÌùÆ¬)
+Added Component: Designator=J7(SATA 15P ÌùÆ¬)
+Add Pin To Net: Unknown Pin: Pin J2-A1
+Add Pin To Net: Unknown Pin: Pin J2-A10
+Add Pin To Net: Unknown Pin: Pin J2-A11
+Add Pin To Net: Unknown Pin: Pin J2-A12
+Add Pin To Net: Unknown Pin: Pin J2-B1
+Add Pin To Net: Unknown Pin: Pin J2-B2
+Add Pin To Net: Unknown Pin: Pin J2-B3
+Add Pin To Net: Unknown Pin: Pin J2-B5
+Add Pin To Net: Unknown Pin: Pin J2-B6
+Add Pin To Net: Unknown Pin: Pin J2-B7
+Add Pin To Net: Unknown Pin: Pin J2-B12
+Add Pin To Net: Unknown Pin: Pin J2-SH1
+Add Pin To Net: Unknown Pin: Pin J2-SH2
+Add Pin To Net: Unknown Pin: Pin J2-SH3
+Add Pin To Net: Unknown Pin: Pin J2-SH4
+Add Pin To Net: Unknown Pin: Pin U1-1
+Add Pin To Net: Unknown Pin: Pin U1-2
+Add Pin To Net: Unknown Pin: Pin U1-3
+Add Pin To Net: Unknown Pin: Pin U1-4
+Add Pin To Net: Unknown Pin: Pin U1-5
+Add Pin To Net: Unknown Pin: Pin U1-6
+Add Pin To Net: Unknown Pin: Pin U1-7
+Add Pin To Net: Unknown Pin: Pin U1-8
+Add Pin To Net: Unknown Pin: Pin U2-78
+Add Pin To Net: Unknown Pin: Pin U2-79
+Add Pin To Net: Unknown Pin: Pin U2-80
+Add Pin To Net: Unknown Pin: Pin U2-81
+Add Pin To Net: Unknown Pin: Pin U2-82
+Add Pin To Net: Unknown Pin: Pin U2-83
+Add Pin To Net: Unknown Pin: Pin U2-84
+Add Pin To Net: Unknown Pin: Pin U2-85
+Add Pin To Net: Unknown Pin: Pin U2-86
+Add Pin To Net: Unknown Pin: Pin U2-87
+Add Pin To Net: Unknown Pin: Pin U2-88
+Add Pin To Net: Unknown Pin: Pin U2-89
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-2
+Add Pin To Net: Unknown Pin: Pin U3-3
+Add Pin To Net: Unknown Pin: Pin U3-4
+Add Pin To Net: Unknown Pin: Pin U3-5
+Add Pin To Net: Unknown Pin: Pin U3-6
+Add Pin To Net: Unknown Pin: Pin U3-7
+Add Pin To Net: Unknown Pin: Pin U3-8
+Add Pin To Net: Unknown Pin: Pin U3-9
+Add Pin To Net: Unknown Pin: Pin U3-10
+Add Pin To Net: Unknown Pin: Pin U3-11
+Add Pin To Net: Unknown Pin: Pin U4-1
+Add Pin To Net: Unknown Pin: Pin U4-2
+Add Pin To Net: Unknown Pin: Pin U4-3
+Add Pin To Net: Unknown Pin: Pin U4-4
+Add Pin To Net: Unknown Pin: Pin U4-5
+Add Pin To Net: Unknown Pin: Pin U4-6
+Add Pin To Net: Unknown Pin: Pin U4-7
+Add Pin To Net: Unknown Pin: Pin U4-8
+Add Pin To Net: Unknown Pin: Pin U4-9
+Add Pin To Net: Unknown Pin: Pin U5-1
+Add Pin To Net: Unknown Pin: Pin U5-2
+Add Pin To Net: Unknown Pin: Pin U5-3
+Add Pin To Net: Unknown Pin: Pin U5-4
+Add Pin To Net: Unknown Pin: Pin U5-5
+Add Pin To Net: Unknown Pin: Pin U5-6
+Add Pin To Net: Unknown Pin: Pin U5-7
+Add Pin To Net: Unknown Pin: Pin U5-8
+Add Pin To Net: Unknown Pin: Pin U5-9
+Add Pin To Net: Unknown Pin: Pin U6-1
+Add Pin To Net: Unknown Pin: Pin U6-2
+Add Pin To Net: Unknown Pin: Pin U6-3
+Add Pin To Net: Unknown Pin: Pin U6-4
+Add Pin To Net: Unknown Pin: Pin U6-5
+Add Pin To Net: Unknown Pin: Pin U6-6
+Add Pin To Net: Unknown Pin: Pin U6-7
+Add Pin To Net: Unknown Pin: Pin U6-8
+Add Pin To Net: Unknown Pin: Pin U6-9
+Add Pin To Net: Unknown Pin: Pin U7-1
+Add Pin To Net: Unknown Pin: Pin U7-2
+Add Pin To Net: Unknown Pin: Pin U7-3
+Add Pin To Net: Unknown Pin: Pin U7-4
+Add Pin To Net: Unknown Pin: Pin U7-5
+Add Pin To Net: Unknown Pin: Pin U7-6
+Add Pin To Net: Unknown Pin: Pin U7-7
+Add Pin To Net: Unknown Pin: Pin U7-8
+Add Pin To Net: Unknown Pin: Pin U7-9
+Add Pin To Net: Unknown Pin: Pin U8-1
+Add Pin To Net: Unknown Pin: Pin U8-2
+Add Pin To Net: Unknown Pin: Pin U8-3
+Add Pin To Net: Unknown Pin: Pin U8-4
+Add Pin To Net: Unknown Pin: Pin U8-5
+Add Pin To Net: Unknown Pin: Pin U8-6
+Add Pin To Net: Unknown Pin: Pin U8-7
+Add Pin To Net: Unknown Pin: Pin U8-8
+Add Pin To Net: Unknown Pin: Pin U8-9
+Add Pin To Net: Unknown Pin: Pin Y1-1
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Pin To Net: Unknown Pin: Pin Y1-3
+Add Pin To Net: Unknown Pin: Pin Y1-4
+Add Differential Pair: Number of nets in differential pair PECLKN is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKP is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP5 is 1 instead of 2
+Added Member To Class: ClassName=Connector Member=Component J1 SATA15P
+Add Class Member: Failed to add class member : Component J2 Typec 24p
+Added Member To Class: ClassName=Connector Member=Component J3 SATA15P
+Added Member To Class: ClassName=Connector Member=Component J4 SATA15P
+Added Member To Class: ClassName=Connector Member=Component J5 SATA15P
+Added Member To Class: ClassName=Connector Member=Component J6 SATA15P
+Added Member To Class: ClassName=Connector Member=Component J7 SATA15P
+Add Class Member: Failed to add class member : Component U1 P25D40H
+Add Class Member: Failed to add class member : Component U3 TPS4034DRC
+Add Class Member: Failed to add class member : Component U4 TPS54335A
+Add Class Member: Failed to add class member : Component U5 TPS54335A
+Add Class Member: Failed to add class member : Component U6 TPS54335A
+Add Class Member: Failed to add class member : Component U7 TPS54335A
+Add Class Member: Failed to add class member : Component U8 TPS54335A
+Add Class Member: Failed to add class member : Component Y1 25Mhz

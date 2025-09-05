@@ -1,0 +1,225 @@
+Removed Pin From Net: NetName=GND Pin=C70-1
+Removed Pin From Net: NetName=VCC25 Pin=C71-1
+Removed Pin From Net: NetName=GND Pin=C71-2
+Removed Pin From Net: NetName=GND Pin=C72-1
+Removed Pin From Net: NetName=VCC25 Pin=C73-1
+Removed Pin From Net: NetName=GND Pin=C73-2
+Removed Pin From Net: NetName=VCC25 Pin=L4-1
+Removed Pin From Net: NetName=VCC25 Pin=L5-1
+Removed Pin From Net: NetName=VCC25 Pin=R25-1
+Removed Pin From Net: NetName=VCC25 Pin=R26-1
+Removed Member From Class: ClassName=ASM1166 Member=C71
+Removed Member From Class: ClassName=ASM1166 Member=C72
+Removed Member From Class: ClassName=ASM1166 Member=C73
+Removed Member From Class: ClassName=ASM1166 Member=L4
+Removed Member From Class: ClassName=ASM1166 Member=L5
+Change Component Footprint: Designator=U7 Old Footprint=QFN-76_L9.0-W9.0-P0.40-EP6.3-TL New Footprint=QFN88 10X10
+Change Component Comment : Designator=R26 Old Comment=0R 1% New Comment=1.6K 1%
+Change Component Comment : Designator=R25 Old Comment=0R 1% New Comment=12.1K 1%
+Change Component Comment : Designator=R21 Old Comment=1K 5% New Comment=1K 5% NC
+Change Component Comment : Designator=C70 Old Comment=100nF/16V New Comment=10uF/6.3V
+Added Component: Designator=R27(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R28(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R29(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R30(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R31(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R32(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R33(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R34(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R35(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R36(r0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC25O Pin=C70-1
+Added Pin To Net: NetName=GND Pin=C70-2
+Added Pin To Net: NetName=GND Pin=J2-P1
+Added Pin To Net: NetName=GND Pin=J2-P4
+Added Pin To Net: NetName=GND Pin=J2-P7
+Added Pin To Net: NetName=GND Pin=J8-P1
+Added Pin To Net: NetName=GND Pin=J8-P4
+Added Pin To Net: NetName=CLKREQN Pin=J8-P5
+Added Pin To Net: NetName=PERSTN Pin=J8-P6
+Added Pin To Net: NetName=GND Pin=J8-P7
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
+Added Pin To Net: NetName=GND Pin=R25-1
+Added Pin To Net: NetName=TESTEN Pin=R25-2
+Added Pin To Net: NetName=GND Pin=R26-1
+Added Pin To Net: NetName=GPIO5 Pin=R26-2
+Added Pin To Net: NetName=GND Pin=R27-1
+Added Pin To Net: NetName=REXT Pin=R27-2
+Added Pin To Net: NetName=GND Pin=R28-1
+Added Pin To Net: NetName=GPIO4 Pin=R28-2
+Added Pin To Net: NetName=VCC33 Pin=R29-1
+Added Pin To Net: NetName=I2CS_CLK Pin=R29-2
+Added Pin To Net: NetName=GND Pin=R30-1
+Added Pin To Net: NetName=GPIO3 Pin=R30-2
+Added Pin To Net: NetName=VCC33 Pin=R31-1
+Added Pin To Net: NetName=I2CS_DAT Pin=R31-2
+Added Pin To Net: NetName=GND Pin=R32-1
+Added Pin To Net: NetName=GPIO2 Pin=R32-2
+Added Pin To Net: NetName=VCC33 Pin=R33-1
+Added Pin To Net: NetName=UART_TX Pin=R33-2
+Added Pin To Net: NetName=GND Pin=R34-1
+Added Pin To Net: NetName=GPIO1 Pin=R34-2
+Added Pin To Net: NetName=VCC33 Pin=R35-1
+Added Pin To Net: NetName=UART_RX Pin=R35-2
+Added Pin To Net: NetName=GND Pin=R36-1
+Added Pin To Net: NetName=GPIO0 Pin=R36-2
+Added Pin To Net: NetName=VCC25 Pin=U7-47
+Added Pin To Net: NetName=VCC25 Pin=U7-53
+Added Pin To Net: NetName=VCC25 Pin=U7-68
+Added Pin To Net: NetName=VCC25 Pin=U7-79
+Added Pin To Net: NetName=VDD105 Pin=U7-84
+Added Pin To Net: NetName=VCC33 Pin=U7-85
+Added Pin To Net: NetName=SPI_CLK Pin=U7-86
+Added Pin To Net: NetName=SPI_DIO Pin=U7-87
+Added Pin To Net: NetName=SPI_CS Pin=U7-88
+Added Pin To Net: NetName=GND Pin=U7-89
+Change Net Name : Old Net Name=PERXN1 New Net Name=PERX1_N
+Change Net Name : Old Net Name=PERXP1 New Net Name=PERX1_P
+Change Net Name : Old Net Name=PETXN1 New Net Name=PETX1_N
+Change Net Name : Old Net Name=PETXP1 New Net Name=PETX1_P
+Change Net Name : Old Net Name=RX6_N New Net Name=SRX6_N
+Change Net Name : Old Net Name=RX6_P New Net Name=SRX6_P
+Change Net Name : Old Net Name=SRXP0 New Net Name=SRX0_P
+Change Net Name : Old Net Name=STXN0 New Net Name=STX0_N
+Change Net Name : Old Net Name=STXP0 New Net Name=STX0_P
+Change Net Name : Old Net Name=TX3_P New Net Name=STX3_P
+Change Net Name : Old Net Name=TX6_N New Net Name=STX6_N
+Change Net Name : Old Net Name=TX6_P New Net Name=STX6_P
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=Blue
+Added Pin To Net: NetName=PECLK_N Pin=J8-P3
+Added Pin To Net: NetName=PECLK_N Pin=U7-72
+Added Net: Name=PECLK_N
+Added Pin To Net: NetName=PECLK_P Pin=J8-P2
+Added Pin To Net: NetName=PECLK_P Pin=U7-71
+Added Net: Name=PECLK_P
+Added Pin To Net: NetName=PERX0_N Pin=J2-P3
+Added Pin To Net: NetName=PERX0_N Pin=U7-46
+Added Net: Name=PERX0_N
+Added Pin To Net: NetName=PERX0_P Pin=J2-P2
+Added Pin To Net: NetName=PERX0_P Pin=U7-45
+Added Net: Name=PERX0_P
+Added Pin To Net: NetName=PETX0_N Pin=J2-P6
+Added Pin To Net: NetName=PETX0_N Pin=U7-49
+Added Net: Name=PETX0_N
+Added Pin To Net: NetName=PETX0_P Pin=J2-P5
+Added Pin To Net: NetName=PETX0_P Pin=U7-48
+Added Net: Name=PETX0_P
+Added Pin To Net: NetName=SRX1_N Pin=C74-2
+Added Pin To Net: NetName=SRX1_N Pin=U7-34
+Added Net: Name=SRX1_N
+Added Pin To Net: NetName=SRX1_P Pin=C77-2
+Added Pin To Net: NetName=SRX1_P Pin=U7-33
+Added Net: Name=SRX1_P
+Added Pin To Net: NetName=SRX2_N Pin=C75-2
+Added Pin To Net: NetName=SRX2_N Pin=U7-9
+Added Net: Name=SRX2_N
+Added Pin To Net: NetName=SRX2_P Pin=C78-2
+Added Pin To Net: NetName=SRX2_P Pin=U7-10
+Added Net: Name=SRX2_P
+Added Pin To Net: NetName=SRX3_N Pin=C76-2
+Added Pin To Net: NetName=SRX3_N Pin=U7-3
+Added Net: Name=SRX3_N
+Added Pin To Net: NetName=SRX3_P Pin=C79-2
+Added Pin To Net: NetName=SRX3_P Pin=U7-2
+Added Pin To Net: NetName=SRX3_P Pin=U7-5
+Added Net: Name=SRX3_P
+Added Pin To Net: NetName=SRX4_N Pin=C80-2
+Added Pin To Net: NetName=SRX4_N Pin=U7-82
+Added Net: Name=SRX4_N
+Added Pin To Net: NetName=SRX4_P Pin=C83-2
+Added Pin To Net: NetName=SRX4_P Pin=U7-83
+Added Net: Name=SRX4_P
+Added Pin To Net: NetName=SRX5_N Pin=C81-2
+Added Pin To Net: NetName=SRX5_N Pin=U7-76
+Added Net: Name=SRX5_N
+Added Pin To Net: NetName=SRX5_P Pin=C84-2
+Added Pin To Net: NetName=SRX5_P Pin=U7-75
+Added Net: Name=SRX5_P
+Added Pin To Net: NetName=STX1_N Pin=C4-2
+Added Pin To Net: NetName=STX1_N Pin=U7-36
+Added Net: Name=STX1_N
+Added Pin To Net: NetName=STX1_P Pin=C1-2
+Added Pin To Net: NetName=STX1_P Pin=U7-37
+Added Net: Name=STX1_P
+Added Pin To Net: NetName=STX2_N Pin=C5-2
+Added Pin To Net: NetName=STX2_N Pin=U7-8
+Added Net: Name=STX2_N
+Added Pin To Net: NetName=STX2_P Pin=C2-2
+Added Pin To Net: NetName=STX2_P Pin=U7-7
+Added Net: Name=STX2_P
+Added Pin To Net: NetName=STX3_N Pin=C6-2
+Added Pin To Net: NetName=STX3_N Pin=U7-4
+Added Net: Name=STX3_N
+Added Pin To Net: NetName=STX4_N Pin=C10-2
+Added Pin To Net: NetName=STX4_N Pin=U7-81
+Added Net: Name=STX4_N
+Added Pin To Net: NetName=STX4_P Pin=C7-2
+Added Pin To Net: NetName=STX4_P Pin=U7-80
+Added Net: Name=STX4_P
+Added Pin To Net: NetName=STX5_N Pin=C11-2
+Added Pin To Net: NetName=STX5_N Pin=U7-77
+Added Net: Name=STX5_N
+Added Pin To Net: NetName=STX5_P Pin=C8-2
+Added Pin To Net: NetName=STX5_P Pin=U7-78
+Added Net: Name=STX5_P
+Add Differential Pair: Number of nets in differential pair cap_RX2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair cap_RX5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair cap_TX5 is 1 instead of 2
+Added Differential Pair: Name=PECLK
+Added Differential Pair: Name=PERX0
+Added Differential Pair: Name=PERX1
+Added Differential Pair: Name=PETX0
+Added Differential Pair: Name=PETX1
+Add Differential Pair: Number of nets in differential pair SRX0 is 1 instead of 2
+Added Differential Pair: Name=SRX1
+Added Differential Pair: Name=SRX2
+Added Differential Pair: Name=SRX3
+Added Differential Pair: Name=SRX4
+Added Differential Pair: Name=SRX5
+Added Differential Pair: Name=STX0
+Added Differential Pair: Name=STX1
+Added Differential Pair: Name=STX2
+Add Differential Pair: Number of nets in differential pair STX3 is 1 instead of 2
+Added Differential Pair: Name=STX4
+Added Differential Pair: Name=STX5
+Added Member To Class: ClassName=ASM1166 Member=Component R27 12.1K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R28 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R29 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R30 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R31 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R32 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R33 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R34 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R35 1.6K 1%
+Added Member To Class: ClassName=ASM1166 Member=Component R36 1.6K 1%

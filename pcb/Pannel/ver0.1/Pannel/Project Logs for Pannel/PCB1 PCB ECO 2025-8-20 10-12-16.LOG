@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=VCC12V Pin=J9-1
+Removed Pin From Net: NetName=GND Pin=J9-2
+Removed Member From Class: ClassName=Connector Member=J9
+Added Component: Designator=TP1(焊盘 5x3)
+Add component (AddParameter): Name = "BOM名称"; Value = "测试环"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=TP2(焊盘 5x3)
+Add component (AddParameter): Name = "BOM名称"; Value = "测试环"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin TP1-1
+Add Pin To Net: Unknown Pin: Pin TP2-1
+Added Member To Class: ClassName=Connector Member=Component TP1 TEST TP
+Added Member To Class: ClassName=Connector Member=Component TP2 TEST TP

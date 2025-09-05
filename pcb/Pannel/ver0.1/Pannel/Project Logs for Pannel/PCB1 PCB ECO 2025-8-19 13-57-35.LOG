@@ -1,0 +1,6 @@
+Removed Member From Class: ClassName=SATA Member=cap_RX0_N
+Removed Member From Class: ClassName=SATA Member=cap_RX0_P
+Removed Member From Class: ClassName=SATA Member=cap_TX0_N
+Removed Member From Class: ClassName=SATA Member=cap_TX0_P
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4

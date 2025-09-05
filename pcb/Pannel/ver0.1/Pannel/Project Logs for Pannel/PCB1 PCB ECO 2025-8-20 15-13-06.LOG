@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=VDD105 Pin=C55-1
+Removed Pin From Net: NetName=GND Pin=C55-2
+Removed Pin From Net: NetName=VDD105 Pin=C57-1
+Removed Pin From Net: NetName=GND Pin=C57-2
+Removed Pin From Net: NetName=VCC33 Pin=C65-1
+Removed Pin From Net: NetName=GND Pin=C65-2
+Removed Pin From Net: NetName=VCC25 Pin=C67-1
+Removed Pin From Net: NetName=GND Pin=C67-2
+Removed Pin From Net: NetName=VCC25 Pin=C68-1
+Removed Pin From Net: NetName=GND Pin=C68-2
+Removed Member From Class: ClassName=ASM1166 Member=C55
+Removed Member From Class: ClassName=ASM1166 Member=C57
+Removed Member From Class: ClassName=ASM1166 Member=C65
+Removed Member From Class: ClassName=ASM1166 Member=C67
+Removed Member From Class: ClassName=ASM1166 Member=C68

@@ -1,0 +1,157 @@
+Removed Pin From Net: NetName=RX2_N Pin=J1-S5
+Removed Pin From Net: NetName=RX2_P Pin=J1-S6
+Removed Pin From Net: NetName=RX1_N Pin=J3-S5
+Removed Pin From Net: NetName=RX1_P Pin=J3-S6
+Removed Pin From Net: NetName=RX3_N Pin=J4-S5
+Removed Pin From Net: NetName=RX3_P Pin=J4-S6
+Removed Pin From Net: NetName=RX4_N Pin=J5-S5
+Removed Pin From Net: NetName=RX4_P Pin=J5-S6
+Removed Pin From Net: NetName=RX5_N Pin=J6-S5
+Removed Pin From Net: NetName=RX5_P Pin=J6-S6
+Removed Pin From Net: NetName=RX6_N Pin=J7-S5
+Removed Pin From Net: NetName=RX6_P Pin=J7-S6
+Change Component Footprint: Designator=C48 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C49 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C50 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C51 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C52 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C53 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C54 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C55 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C56 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C57 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C58 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C59 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C60 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C61 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C62 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C63 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C64 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C65 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C66 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C67 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C68 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C69 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C70 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C71 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C72 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C73 Old Footprint=C 0805_L New Footprint=C 0402_L
+Change Component Footprint: Designator=R21 Old Footprint=R 0805_L New Footprint=R 0402_L
+Change Component Footprint: Designator=R22 Old Footprint=R 0805_L New Footprint=R 0402_L
+Change Component Footprint: Designator=R23 Old Footprint=R 0805_L New Footprint=R 0402_L
+Change Component Footprint: Designator=R24 Old Footprint=R 0805_L New Footprint=R 0402_L
+Change Component Footprint: Designator=R25 Old Footprint=R 0805_L New Footprint=R 0402_L
+Change Component Footprint: Designator=R26 Old Footprint=R 0805_L New Footprint=R 0402_L
+Added Component: Designator=U6(ESOP8_L)
+Added Component: Designator=Y1(OSC 3225-4P)
+Add Pin To Net: Unknown Pin: Pin C74-2
+Add Pin To Net: Unknown Pin: Pin C75-2
+Add Pin To Net: Unknown Pin: Pin C76-2
+Add Pin To Net: Unknown Pin: Pin C77-2
+Add Pin To Net: Unknown Pin: Pin C78-2
+Add Pin To Net: Unknown Pin: Pin C79-2
+Add Pin To Net: Unknown Pin: Pin C80-2
+Add Pin To Net: Unknown Pin: Pin C81-2
+Add Pin To Net: Unknown Pin: Pin C82-2
+Add Pin To Net: Unknown Pin: Pin C83-2
+Add Pin To Net: Unknown Pin: Pin C84-2
+Add Pin To Net: Unknown Pin: Pin C85-2
+Added Pin To Net: NetName=SPI_CS Pin=U6-1
+Added Pin To Net: NetName=SPI_DIO Pin=U6-2
+Added Pin To Net: NetName=NetR23_1 Pin=U6-3
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Pin To Net: NetName=SPI_DO Pin=U6-5
+Added Pin To Net: NetName=SPI_CLK Pin=U6-6
+Added Pin To Net: NetName=NetR22_1 Pin=U6-7
+Added Pin To Net: NetName=VCC33 Pin=U6-8
+Add Pin To Net: Unknown Pin: Pin U7-78
+Add Pin To Net: Unknown Pin: Pin U7-79
+Add Pin To Net: Unknown Pin: Pin U7-80
+Add Pin To Net: Unknown Pin: Pin U7-81
+Add Pin To Net: Unknown Pin: Pin U7-82
+Add Pin To Net: Unknown Pin: Pin U7-83
+Add Pin To Net: Unknown Pin: Pin U7-84
+Add Pin To Net: Unknown Pin: Pin U7-85
+Add Pin To Net: Unknown Pin: Pin U7-86
+Add Pin To Net: Unknown Pin: Pin U7-87
+Add Pin To Net: Unknown Pin: Pin U7-88
+Add Pin To Net: Unknown Pin: Pin U7-89
+Added Pin To Net: NetName=XOUT Pin=Y1-1
+Added Pin To Net: NetName=GND Pin=Y1-2
+Added Pin To Net: NetName=XIN Pin=Y1-3
+Added Pin To Net: NetName=GND Pin=Y1-4
+Added Pin To Net: NetName=cap_RX1_N Pin=J3-S5
+Added Net: Name=cap_RX1_N
+Added Pin To Net: NetName=cap_RX1_P Pin=J1-S6
+Added Pin To Net: NetName=cap_RX1_P Pin=J3-S6
+Added Pin To Net: NetName=cap_RX1_P Pin=J6-S6
+Added Net: Name=cap_RX1_P
+Added Pin To Net: NetName=cap_RX2_N Pin=J1-S5
+Added Net: Name=cap_RX2_N
+Added Pin To Net: NetName=cap_RX3_N Pin=J4-S5
+Added Net: Name=cap_RX3_N
+Added Pin To Net: NetName=cap_RX3_P Pin=J4-S6
+Added Net: Name=cap_RX3_P
+Added Pin To Net: NetName=cap_RX4_N Pin=J5-S5
+Added Net: Name=cap_RX4_N
+Added Pin To Net: NetName=cap_RX4_P Pin=J5-S6
+Added Net: Name=cap_RX4_P
+Added Pin To Net: NetName=cap_RX5_N Pin=J6-S5
+Added Net: Name=cap_RX5_N
+Added Pin To Net: NetName=cap_RX6_N Pin=J7-S5
+Added Net: Name=cap_RX6_N
+Added Pin To Net: NetName=cap_RX6_P Pin=J7-S6
+Added Net: Name=cap_RX6_P
+Added Differential Pair: Name=cap_RX1
+Add Differential Pair: Number of nets in differential pair cap_RX2 is 1 instead of 2
+Added Differential Pair: Name=cap_RX3
+Added Differential Pair: Name=cap_RX4
+Add Differential Pair: Number of nets in differential pair cap_RX5 is 1 instead of 2
+Added Differential Pair: Name=cap_RX6
+Add Differential Pair: Number of nets in differential pair cap_TX5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKN is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKP is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP5 is 1 instead of 2
+Add Class Member: Failed to add class member : Component C74 10nF 6.3V
+Add Class Member: Failed to add class member : Component C75 10nF 6.3V
+Add Class Member: Failed to add class member : Component C76 10nF 6.3V
+Add Class Member: Failed to add class member : Component C77 10nF 6.3V
+Add Class Member: Failed to add class member : Component C78 10nF 6.3V
+Add Class Member: Failed to add class member : Component C79 10nF 6.3V
+Add Class Member: Failed to add class member : Component C80 10nF 6.3V
+Add Class Member: Failed to add class member : Component C81 10nF 6.3V
+Add Class Member: Failed to add class member : Component C82 10nF 6.3V
+Add Class Member: Failed to add class member : Component C83 10nF 6.3V
+Add Class Member: Failed to add class member : Component C84 10nF 6.3V
+Add Class Member: Failed to add class member : Component C85 10nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component U6 P25D40H
+Added Member To Class: ClassName=ASM1166 Member=Component Y1 25Mhz

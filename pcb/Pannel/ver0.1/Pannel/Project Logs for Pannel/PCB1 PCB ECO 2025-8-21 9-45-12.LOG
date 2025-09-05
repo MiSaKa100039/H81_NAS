@@ -1,0 +1,5 @@
+Removed Member From Class: ClassName=PWR Member=GND
+Removed Member From Class: ClassName=PWR Member=VCC25
+Removed Member From Class: ClassName=PWR Member=VCC33
+Removed Member From Class: ClassName=PWR Member=VDD105
+Change Net Color : Old Net Color=RGB(0, 117, 173) New Net Color=RGB(138, 32, 219)

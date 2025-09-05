@@ -1,0 +1,5 @@
+Removed Member From Class: ClassName=Connector Member=JP1
+Removed Member From Class: ClassName=Connector Member=JP2
+Removed Member From Class: ClassName=Connector Member=JP3
+Removed Member From Class: ClassName=Connector Member=JP4
+Added Class: Name=LED

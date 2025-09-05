@@ -1,0 +1,57 @@
+Added Component: Designator=JP3(XH2.54-WS-2P)
+Add component (AddParameter): Name = "BOM名称"; Value = "2P接插件"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=JP4(XH2.54-WS-2P)
+Add component (AddParameter): Name = "BOM名称"; Value = "2P接插件"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin U7-78
+Add Pin To Net: Unknown Pin: Pin U7-79
+Add Pin To Net: Unknown Pin: Pin U7-80
+Add Pin To Net: Unknown Pin: Pin U7-81
+Add Pin To Net: Unknown Pin: Pin U7-82
+Add Pin To Net: Unknown Pin: Pin U7-83
+Add Pin To Net: Unknown Pin: Pin U7-84
+Add Pin To Net: Unknown Pin: Pin U7-85
+Add Pin To Net: Unknown Pin: Pin U7-86
+Add Pin To Net: Unknown Pin: Pin U7-87
+Add Pin To Net: Unknown Pin: Pin U7-88
+Add Pin To Net: Unknown Pin: Pin U7-89
+Add Differential Pair: Number of nets in differential pair cap_RX2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair cap_RX5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair cap_TX5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKN is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PECLKP is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PERXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair PETXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair SRXP5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN3 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXN5 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP0 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP1 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP4 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair STXP5 is 1 instead of 2
+Added Member To Class: ClassName=Connector Member=Component JP3 HDR-1X2
+Added Member To Class: ClassName=Connector Member=Component JP4 HDR-1X2

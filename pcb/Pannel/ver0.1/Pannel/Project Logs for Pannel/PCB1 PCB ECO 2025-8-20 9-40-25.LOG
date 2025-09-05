@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=PERX0_P Pin=J2-P2
+Removed Pin From Net: NetName=PERX0_N Pin=J2-P3
+Removed Pin From Net: NetName=PETX0_P Pin=J2-P5
+Removed Pin From Net: NetName=PETX0_N Pin=J2-P6
+Added Pin To Net: NetName=PERX0_N Pin=J2-P2
+Added Pin To Net: NetName=PERX0_P Pin=J2-P3
+Added Pin To Net: NetName=PETX0_N Pin=J2-P5
+Added Pin To Net: NetName=PETX0_P Pin=J2-P6
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
