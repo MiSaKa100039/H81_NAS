@@ -1,0 +1,10 @@
+Added Pin To Net: NetName=CLKREQN Pin=J9-A2
+Added Pin To Net: NetName=PERSTN Pin=J9-A3
+Added Pin To Net: NetName=PECLK_N Pin=J9-A10
+Added Pin To Net: NetName=PECLK_P Pin=J9-A11
+Added Pin To Net: NetName=PETX0_N Pin=J9-B2
+Added Pin To Net: NetName=PETX0_P Pin=J9-B3
+Added Pin To Net: NetName=PERX0_N Pin=J9-B10
+Added Pin To Net: NetName=PERX0_P Pin=J9-B11
+Add Pin To Net: Unknown Pin: Pin JP1-1
+Add Pin To Net: Unknown Pin: Pin JP2-1

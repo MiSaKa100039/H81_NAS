@@ -1,5 +1,5 @@
 ----------------------------------------------------------------------------------------------------------------------------------
-NCDrill File Report For: PCB1.PcbDoc   2025/8/27  19:52:17
+NCDrill File Report For: PCB1.PcbDoc   2025/9/6  22:28:20
 ----------------------------------------------------------------------------------------------------------------------------------
 
 Layer Pair : TOP to BOTTOM
@@ -8,11 +8,10 @@ EIA File   : PCB1.DRL
 
 Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
 ----------------------------------------------------------------------------------------------------------------------------------
-T1      0.3mm (12mil)                                             Round             669       PTH        1792.46mm (70.57inch)
-T2      0.79mm (31mil)                                            Round             14        PTH        27.74mm (1.09inch)
-T3      1.4mm (55mil)                                             Round             4         PTH        30.31mm (1.19inch)
-T4      2.7mm (106mil)                                            Round             2         PTH        5.08mm (0.20inch)
+T1      0.3mm (12mil)                                             Round             629       PTH        1754.47mm (69.07inch)
+T2      0.7mm (28mil)                                             Round             4         PTH        13.40mm (0.53inch)
+T3      2.7mm (106mil)                                            Round             2         PTH        5.08mm (0.20inch)
 ----------------------------------------------------------------------------------------------------------------------------------
-Totals                                                                              689
+Totals                                                                              635
 
-Total Processing Time (hh:mm:ss) : 00:00:00
+Total Processing Time (hh:mm:ss) : 00:00:01

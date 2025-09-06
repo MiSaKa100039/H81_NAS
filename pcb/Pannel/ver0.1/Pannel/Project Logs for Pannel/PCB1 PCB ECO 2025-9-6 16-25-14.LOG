@@ -1,0 +1,94 @@
+Removed Pin From Net: NetName=PERX0_P Pin=U7-45
+Removed Pin From Net: NetName=PERX0_N Pin=U7-46
+Removed Pin From Net: NetName=PETX0_P Pin=U7-48
+Removed Pin From Net: NetName=PETX0_N Pin=U7-49
+Removed Pin From Net: NetName=PETX1_P Pin=U7-51
+Removed Pin From Net: NetName=PETX1_N Pin=U7-52
+Removed Pin From Net: NetName=PERX1_P Pin=U7-54
+Removed Pin From Net: NetName=PERX1_N Pin=U7-55
+Added Component: Designator=C33(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C34(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C55(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C57(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C65(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C67(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C68(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C88(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=PERX0_P Pin=C33-1
+Added Pin To Net: NetName=PERX0_N Pin=C34-1
+Added Pin To Net: NetName=PETX0_P Pin=C55-1
+Added Pin To Net: NetName=PETX0_N Pin=C57-1
+Added Pin To Net: NetName=PETX1_P Pin=C65-1
+Added Pin To Net: NetName=PETX1_N Pin=C67-1
+Added Pin To Net: NetName=PERX1_P Pin=C68-1
+Added Pin To Net: NetName=PERX1_N Pin=C88-1
+Add Pin To Net: Unknown Pin: Pin JP1-1
+Add Pin To Net: Unknown Pin: Pin JP2-1
+Added Pin To Net: NetName=cap_PERX0_N Pin=C34-2
+Added Pin To Net: NetName=cap_PERX0_N Pin=U7-46
+Added Net: Name=cap_PERX0_N
+Added Pin To Net: NetName=cap_PERX0_P Pin=C33-2
+Added Pin To Net: NetName=cap_PERX0_P Pin=U7-45
+Added Net: Name=cap_PERX0_P
+Added Pin To Net: NetName=cap_PERX1_N Pin=C88-2
+Added Pin To Net: NetName=cap_PERX1_N Pin=U7-55
+Added Net: Name=cap_PERX1_N
+Added Pin To Net: NetName=cap_PERX1_P Pin=C68-2
+Added Pin To Net: NetName=cap_PERX1_P Pin=U7-54
+Added Net: Name=cap_PERX1_P
+Added Pin To Net: NetName=cap_PETX0_N Pin=C57-2
+Added Pin To Net: NetName=cap_PETX0_N Pin=U7-49
+Added Net: Name=cap_PETX0_N
+Added Pin To Net: NetName=cap_PETX0_P Pin=C55-2
+Added Pin To Net: NetName=cap_PETX0_P Pin=U7-48
+Added Net: Name=cap_PETX0_P
+Added Pin To Net: NetName=cap_PETX1_N Pin=C67-2
+Added Pin To Net: NetName=cap_PETX1_N Pin=U7-52
+Added Net: Name=cap_PETX1_N
+Added Pin To Net: NetName=cap_PETX1_P Pin=C65-2
+Added Pin To Net: NetName=cap_PETX1_P Pin=U7-51
+Added Net: Name=cap_PETX1_P
+Added Differential Pair: Name=cap_PERX0
+Added Differential Pair: Name=cap_PERX1
+Added Differential Pair: Name=cap_PETX0
+Added Differential Pair: Name=cap_PETX1
+Added Member To Class: ClassName=ASM1166 Member=Component C33 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C34 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C55 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C57 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C65 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C67 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C68 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C88 100nF 6.3V
