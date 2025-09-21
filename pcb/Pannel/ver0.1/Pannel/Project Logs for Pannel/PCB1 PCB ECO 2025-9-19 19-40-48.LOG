@@ -1,0 +1,52 @@
+Change Component Comment : Designator=L1 Old Comment=6.8uH New Comment=3.3uH
+Change Component Comment : Designator=L2 Old Comment=6.8uH New Comment=4.7uH
+Change Component Comment : Designator=L3 Old Comment=6.8uH New Comment=5.6uH
+Change Component Comment : Designator=R10 Old Comment=18.7K 1% New Comment=3.74K 1%
+Change Component Comment : Designator=R16 Old Comment=18.7K 1% New Comment=4.42K 1%
+Change Component Comment : Designator=R4 Old Comment=18.7K 1% New Comment=7.15K 1%
+Change Component Comment : Designator=R20 Old Comment=19.1K 1% New Comment=32K 1%
+Change Component Comment : Designator=R14 Old Comment=19.1K 1% New Comment=47K 1%
+Change Component Comment : Designator=R8 Old Comment=19.1K 1% New Comment=316K 1%
+Change Component Comment : Designator=C46 Old Comment=68pF/25V New Comment=120pF/25V
+Change Component Comment : Designator=C35 Old Comment=68pF/25V New Comment=150pF/25V
+Change Component Comment : Designator=C22 Old Comment=68pF/25V New Comment=220pF/25V
+Change Component Comment : Designator=R13 Old Comment=100K 1% New Comment=95.3K 1%
+Change Component Comment : Designator=R19 Old Comment=100K 1% New Comment=95.3K 1%
+Change Component Comment : Designator=R7 Old Comment=100K 1% New Comment=147K 1%
+Change Component Comment : Designator=C23 Old Comment=560pF/25V New Comment=1.2nF/25V
+Change Component Comment : Designator=C47 Old Comment=560pF/25V New Comment=6.8nF/25V
+Change Component Comment : Designator=C36 Old Comment=560pF/25V New Comment=8.2nF/25V
+Added Component: Designator=C65(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C67(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C68(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=C88(c0402_l)
+Add component (AddParameter): Name = "BOM名称"; Value = "无极性贴片电容"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "材质"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=PETX1_P Pin=C65-1
+Added Pin To Net: NetName=cap_PETX1_P Pin=C65-2
+Added Pin To Net: NetName=PETX1_N Pin=C67-1
+Added Pin To Net: NetName=cap_PETX1_N Pin=C67-2
+Added Pin To Net: NetName=PERX1_P Pin=C68-1
+Added Pin To Net: NetName=cap_PERX1_P Pin=C68-2
+Added Pin To Net: NetName=PERX1_N Pin=C88-1
+Added Pin To Net: NetName=cap_PERX1_N Pin=C88-2
+Add Pin To Net: Unknown Pin: Pin JP1-1
+Add Pin To Net: Unknown Pin: Pin JP2-1
+Added Member To Class: ClassName=ASM1166 Member=Component C65 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C67 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C68 100nF 6.3V
+Added Member To Class: ClassName=ASM1166 Member=Component C88 100nF 6.3V
